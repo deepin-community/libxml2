@@ -1,3 +1,11 @@
+libxml2 (2.12.7+dfsg+really2.9.14-2.1+deb13u3deepin5) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-156182 (medium) - xmlregexp: Fix NULL pointer
+    dereference in xmlRegExecPushStringInternal (hand-written backport)
+    Upstream: https://gitlab.gnome.org/GNOME/libxml2/-/issues/1256
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 21 Dec 2026 22:48:54 +0800
+
 libxml2 (2.12.7+dfsg+really2.9.14-2.1+deb13u3deepin4) unstable; urgency=medium
 
   * fix(cve): CVE-2026-137082 (medium) - parser: Reset attribute
